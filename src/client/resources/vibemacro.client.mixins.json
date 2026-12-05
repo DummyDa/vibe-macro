@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "ru.vibecoder.vibemacro.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "ScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
